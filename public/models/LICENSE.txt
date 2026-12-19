@@ -1,0 +1,8 @@
+All models are CC0 1.0 (public domain), by Quaternius (https://quaternius.com), downloaded from poly.pizza.
+Unused animations were removed from developer.glb; desk.glb and chair.glb were simplified.
+
+developer.glb  https://poly.pizza/m/gKLBoRsyKe
+plant.glb   https://poly.pizza/m/bfLOqIV5uP
+desk.glb    https://poly.pizza/m/V86Go2rlnq
+chair.glb   https://poly.pizza/m/UfKvrZBK6C
+ship.glb    https://poly.pizza/m/u105mYHLHU

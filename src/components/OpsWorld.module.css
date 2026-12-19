@@ -1,0 +1,21 @@
+.root {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(#8fcdec, #dff2f4);
+}
+
+.root canvas {
+  touch-action: none;
+}
+
+.sheet {
+  position: absolute;
+  z-index: 20;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 54dvh;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -6px 28px rgb(34 48 74 / 0.3);
+}

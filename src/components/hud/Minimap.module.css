@@ -1,0 +1,66 @@
+.map {
+  position: absolute;
+  z-index: 10;
+  right: 16px;
+  bottom: 20px;
+  width: 270px;
+  padding: 10px;
+  border-radius: 20px;
+  background: rgb(255 255 255 / 0.92);
+  box-shadow: 0 6px 24px rgb(34 48 74 / 0.18);
+}
+
+.map svg {
+  display: block;
+  width: 100%;
+}
+
+.ground {
+  fill: #eef2f8;
+}
+
+.room {
+  cursor: pointer;
+}
+
+.room polygon {
+  fill: #a9b7cf;
+}
+
+.room polygon[data-current] {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+
+.room:hover polygon {
+  opacity: 0.75;
+}
+
+.room text {
+  fill: #fff;
+  font-size: 7px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.marker {
+  fill: var(--series);
+  stroke: #fff;
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 1199px) {
+  .map {
+    top: 68px;
+    bottom: auto;
+    width: 190px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 759px) {
+  .map {
+    width: 140px;
+  }
+}

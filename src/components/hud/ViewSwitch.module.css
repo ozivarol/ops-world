@@ -1,0 +1,29 @@
+.switch {
+  position: absolute;
+  z-index: 10;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 4px 16px rgb(34 48 74 / 0.16);
+  font-weight: 600;
+}
+
+.switch a {
+  padding: 4px 12px;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  background: #eef2f8;
+}
+
+.switch a[aria-current] {
+  background: var(--ink);
+  color: #fff;
+}

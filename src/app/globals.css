@@ -1,0 +1,37 @@
+:root {
+  --ink: #22304a;
+  --ink-soft: #5c6880;
+  --line: #e3e7ee;
+  --card: #ffffff;
+  --sky: #bfe3f2;
+  --helmet: #ffc83d;
+  --series: #257de0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: var(--sky);
+  color: var(--ink);
+  font-family: var(--font-display), sans-serif;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--series);
+  outline-offset: 2px;
+}

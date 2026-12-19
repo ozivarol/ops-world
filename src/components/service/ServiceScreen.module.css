@@ -1,0 +1,88 @@
+.screen {
+  --ink: #f2f5fa;
+  --ink-soft: #a5b0c5;
+  --line: #333d52;
+  --card: #191f2c;
+  --raised: #262f42;
+  --series: #338ced;
+
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / 340px minmax(0, 1fr);
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--card);
+  color: var(--ink);
+  color-scheme: dark;
+}
+
+.header {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 18px 10px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 22px;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.header p {
+  overflow: hidden;
+  margin: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+.header button {
+  align-self: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin-left: auto;
+  border: 0;
+  border-radius: 10px;
+  background: var(--raised);
+}
+
+.detail {
+  padding: 2px 22px 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #4b5875 transparent;
+}
+
+.empty {
+  display: grid;
+  place-content: center;
+  height: 80%;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 18px;
+  text-align: center;
+}
+
+/* One pane at a time: the list, then the charts. */
+@media (max-width: 759px) {
+  .screen {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .header h2 {
+    font-size: 19px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .screen:not([data-detail]) .detail,
+  .screen[data-detail] > :nth-child(2) {
+    display: none;
+  }
+}

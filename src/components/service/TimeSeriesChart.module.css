@@ -1,0 +1,58 @@
+.chart {
+  margin: 8px 0 0;
+}
+
+.chart figcaption {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.chart figcaption span:last-child {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.chart figcaption b {
+  color: var(--ink);
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+
+.chart text {
+  fill: var(--ink-soft);
+  font-size: 11px;
+}
+
+.grid {
+  stroke: var(--line);
+}
+
+.area {
+  fill: var(--series);
+  opacity: 0.14;
+}
+
+.line {
+  fill: none;
+  stroke: var(--series);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.crosshair {
+  stroke: var(--ink-soft);
+}
+
+.dot {
+  fill: var(--series);
+  stroke: var(--card);
+  stroke-width: 2;
+}

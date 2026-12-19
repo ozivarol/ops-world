@@ -1,0 +1,72 @@
+.charts h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font: 500 17px/1.4 var(--font-mono), monospace;
+}
+
+.back {
+  display: none;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--raised);
+}
+
+.totals {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 4px 0 0;
+}
+
+.totals dt {
+  color: var(--ink-soft);
+}
+
+.totals dd {
+  margin: 0 18px 0 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.totals .period {
+  margin-left: auto;
+  font-size: 14px;
+}
+
+.table {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.table summary {
+  cursor: pointer;
+}
+
+.table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(th, td) {
+  padding: 3px 4px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+
+.table :is(th, td):first-child {
+  text-align: left;
+}
+
+@media (max-width: 759px) {
+  .back {
+    display: block;
+  }
+
+  .totals .period {
+    display: none;
+  }
+}

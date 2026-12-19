@@ -1,0 +1,17 @@
+.page {
+  overflow: hidden;
+  border-radius: 8px;
+  animation: power-on 180ms 120ms ease-out backwards;
+}
+
+@keyframes power-on {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page {
+    animation: none;
+  }
+}
